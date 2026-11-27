@@ -9,6 +9,9 @@ guideline indexes, the Claude Code → OpenCode feature map) lives in `README.md
 > Ported from `dot-claude` (`~/.claude`). OpenCode also auto-reads `~/.claude/CLAUDE.md`
 > as a fallback, but this file is the canonical OpenCode copy.
 
+**Doctrine is the exception.** Blocks delimited by `<!-- <block>: begin -->` … `<!-- <block>: end -->` are authored in `dot-claude` and propagated here by `dot-claude/bin/doctrine.sh`. Edit them there, not here — a local edit is overwritten on the next sync. Everything else in this repo is authored locally, and nothing about this affects **runtime**: the installed artifacts still require no `~/.claude/` present.
+
+
 ## Branch Policy
 
 The user works across many repos with different policies and is forgetful about syncing at
